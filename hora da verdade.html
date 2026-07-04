@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Totalmente Centralizado</title>
+    <style>
+        /* 1. Reset padrão de margens */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 2. O segredo da centralização total */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;         /* Centraliza todos os blocos na horizontal */
+            text-align: center;          /* Centraliza todos os textos */
+            min-height: 100vh;           /* Força a tela a ter 100% da altura do monitor */
+            background-color: #f9f9f9;
+        }
+
+        /* 3. Estruturação dos blocos principais */
+        header, main, footer {
+            width: 100%;
+            max-width: 800px;            /* Limita a largura para o conteúdo não espalhar demais */
+            padding: 40px 20px;
+        }
+
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #eee;
+        }
+
+        /* Centraliza os itens do menu lado a lado */
+        nav ul {
+            display: flex;
+            justify-content: center;     /* Alinha os links no centro horizontal */
+            list-style: none;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #0070f3;
+            font-weight: bold;
+        }
+
+        /* Conteúdo Principal */
+        main {
+            flex: 1;                     /* Faz o miolo ocupar o espaço restante, empurrando o rodapé para baixo */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;     /* Centraliza o conteúdo verticalmente no meio da tela */
+            align-items: center;
+        }
+
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            max-width: 400px;
+            margin-top: 20px;
+        }
+
+        /* 4. Rodapé também centralizado */
+        footer {
+            background-color: #222;
+            color: #fff;
+            max-width: 100%;             /* Permite que o fundo do rodapé ocupe a largura total se quiser */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cris19102017</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Projetos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Conteúdo Centralizado</h2>
+        <p>Tudo aqui dentro está perfeitamente alinhado ao meio da tela de forma responsiva.</p>
+        
+        <div class="card">
+            <h3>Card de Exemplo</h3>
+            <p>Até mesmo blocos internos herdam o alinhamento centralizado automaticamente.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
